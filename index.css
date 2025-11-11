@@ -1,0 +1,78 @@
+body {
+    background-color: aquamarine;
+    background-image: url(back.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: "Figtree", sans-serif;
+}
+
+table, th, td {
+    border: 1px solid black;
+    padding: 5px 10px;
+    text-align: center;
+}
+
+table {
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+}
+
+h2 {
+    padding: 0;
+    margin: 0;
+    font-family: "Lexend Deca", sans-serif;
+}
+
+h1 {
+    font-size: 50px;
+    color: white;
+    font-family: "Zalando Sans SemiExpanded", sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+.contai-total {
+    width: 800px;
+    height: 500px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    background-color: rgb(220, 255, 253);
+    box-shadow: 1px 1px 8px 1px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.center {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.cap {
+    background-color: aquamarine;
+}
+
+.name {
+    background-color: rgb(179, 224, 209);
+}
+
+.name2 {
+    background-color: rgb(221, 255, 244);
+}
+
+.name3 {
+    background-color: rgb(190, 240, 255);
+}
